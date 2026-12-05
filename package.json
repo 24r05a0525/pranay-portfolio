@@ -1,0 +1,11 @@
+{
+  "name": "pranay-kumar-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "client": "npm.cmd --prefix client run dev",
+    "build": "npm.cmd --prefix client run build",
+    "server": "npm.cmd --prefix server run dev"
+  }
+}

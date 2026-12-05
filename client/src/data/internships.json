@@ -1,0 +1,17 @@
+[
+  {
+    "organization": "Infosys Springboard",
+    "role": "Virtual Internship",
+    "duration": "Internship",
+    "technologies": ["Python", "Power BI", "Excel", "Pandas", "Matplotlib"],
+    "description": "Analyzed datasets and created interactive dashboards using Power BI, Excel, Pandas, and Matplotlib to derive actionable insights.",
+    "certificate": "/certificates/INFOSYS_SPRINGBOARD.png"
+  },
+  {
+    "organization": "Defence Electronics Research Laboratory (DLRL)",
+    "role": "Industrial Training",
+    "duration": "6 Months",
+    "technologies": ["Technical Systems", "Project Workflows"],
+    "description": "Gained practical exposure to real-time technical systems and project workflows."
+  }
+]

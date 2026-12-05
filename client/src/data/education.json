@@ -1,0 +1,23 @@
+[
+  {
+    "degree": "B.Tech",
+    "institution": "CMR Institute of Technology, Kandlakoya",
+    "branch": "Computer Science and Engineering",
+    "cgpa": "8.95",
+    "duration": "Pursuing"
+  },
+  {
+    "degree": "Diploma",
+    "institution": "TKR Engineering College",
+    "branch": "Electronics and Communication Engineering",
+    "cgpa": "9.83",
+    "duration": "2024"
+  },
+  {
+    "degree": "S.S.C",
+    "institution": "Mahathi Vidya Nikethan High School, Gajwel",
+    "branch": null,
+    "cgpa": "10.00",
+    "duration": "2021"
+  }
+]

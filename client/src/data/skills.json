@@ -1,0 +1,52 @@
+{
+  "categories": [
+    {
+      "name": "Programming Languages",
+      "items": [
+        { "name": "Java" },
+        { "name": "Python" },
+        { "name": "C" }
+      ]
+    },
+    {
+      "name": "Frontend Technologies",
+      "items": [
+        { "name": "HTML" },
+        { "name": "CSS" },
+        { "name": "JavaScript" },
+        { "name": "React.js" }
+      ]
+    },
+    {
+      "name": "Backend Technologies",
+      "items": [
+        { "name": "Node.js" },
+        { "name": "Express.js" }
+      ]
+    },
+    {
+      "name": "Databases",
+      "items": [
+        { "name": "SQL" },
+        { "name": "MongoDB" }
+      ]
+    },
+    {
+      "name": "Developer Tools",
+      "items": [
+        { "name": "Git" },
+        { "name": "GitHub" },
+        { "name": "Power BI" }
+      ]
+    },
+    {
+      "name": "Other Technologies",
+      "items": [
+        { "name": "DSA" },
+        { "name": "OOP" },
+        { "name": "DBMS" },
+        { "name": "Problem Solving" }
+      ]
+    }
+  ]
+}

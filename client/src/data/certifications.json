@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Generative AI Leader",
+    "issuer": "Google Cloud",
+    "date": "July 23, 2026",
+    "file": "/certificates/generative-ai-leader.pdf"
+  },
+  {
+    "name": "Associate Cloud Engineer",
+    "issuer": "Google Cloud",
+    "date": "August 07, 2026",
+    "file": "/certificates/associate-cloud-engineer.pdf"
+  },
+  {
+    "name": "Smart Coder",
+    "issuer": "Smart Interviews",
+    "date": "2026",
+    "file": "/certificates/SMART-INTERVIEWS.png"
+  }
+]

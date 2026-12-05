@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: pranay-portfolio-api
+    runtime: node
+    plan: free
+    rootDir: server
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: CLIENT_URL
+        fromService:
+          type: web
+          name: pranay-portfolio-site
+          property: url
+
+  - type: web
+    name: pranay-portfolio-site
+    runtime: static
+    rootDir: client
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist

@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Smart Serve",
+    "description": "A service request management application for organizing, tracking, and managing support requests.",
+    "problem": "Service requests need a structured workflow for submission, tracking, and management.",
+    "features": ["Service request management", "Request status tracking", "Organized service workflows"],
+    "technologies": ["HTML", "CSS", "JavaScript", "React.js", "Node.js", "Express.js"],
+    "liveUrl": "https://smartserve-112j.onrender.com",
+    "githubUrl": "https://github.com/24r05a0525/smart-serve-"
+  },
+  {
+    "name": "EduChain",
+    "description": "A web-based educational certificate verification system that uses blockchain principles and SHA-256 hashing to help prevent fake certificates.",
+    "problem": "Educational certificates can be difficult to verify securely.",
+    "features": ["Secure certificate storage", "Certificate verification", "Blockchain-backed integrity"],
+    "technologies": ["HTML", "CSS", "JavaScript", "Python", "Flask", "MySQL", "Blockchain", "SHA-256"],
+    "liveUrl": null,
+    "githubUrl": "https://github.com/24r05a0525/blockchain-education-qualification-system"
+  }
+]
